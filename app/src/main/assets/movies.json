@@ -1,0 +1,242 @@
+{
+  "result": true,
+  "msg": "Movies fetched successfully",
+  "data": [
+    {
+      "id": "MV-001",
+      "title": "The Matrix Trilogy",
+      "year": 1999,
+      "genre": "Sci-Fi",
+      "rating": 8.7,
+      "director": "The Wachowskis",
+      "duration": "6h 42m",
+      "poster": "https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg",
+      "description": "A computer hacker learns about the true nature of reality and his role in the war against its controllers.",
+      "language": "English",
+      "trending": true,
+      "parts": [
+        { "partId": "p1", "title": "The Matrix", "watched": false, "duration": "2h 16m" },
+        { "partId": "p2", "title": "The Matrix Reloaded", "watched": false, "duration": "2h 18m" },
+        { "partId": "p3", "title": "The Matrix Revolutions", "watched": false, "duration": "2h 9m" }
+      ]
+    },
+    {
+      "id": "MV-002",
+
+      "title": "Inception",
+      "year": 2010,
+      "genre": "Thriller",
+      "rating": 8.8,
+      "director": "Christopher Nolan",
+      "duration": null,
+      "poster": "https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg",
+      "description": "A thief who steals corporate secrets through dream-sharing technology is given the inverse task of planting an idea into a CEO's mind.",
+      "language": "English",
+      "trending": true,
+      "parts": []
+    },
+    {
+      "id": "MV-003",
+      "title": "Interstellar",
+      "year": 2014,
+      "genre": "Sci-Fi",
+      "rating": null,
+      "director": "Christopher Nolan",
+      "duration": "2h 49m",
+      "poster": null,
+      "description": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",
+      "language": "English",
+      "trending": false,
+      "parts": []
+    },
+    {
+      "id": "MV-004",
+      "title": "The Dark Knight Trilogy",
+      "year": 2005,
+      "genre": "Action",
+      "rating": 9.0,
+      "director": "Christopher Nolan",
+      "duration": "7h 36m",
+      "poster": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+      "description": "Batman's epic journey from Bruce Wayne to becoming Gotham's protector.",
+      "language": "English",
+      "trending": true,
+      "parts": [
+        { "partId": "p1", "title": "Batman Begins", "watched": false, "duration": "2h 20m" },
+        { "partId": "p2", "title": "The Dark Knight", "watched": false, "duration": "2h 32m" },
+        { "partId": "p3", "title": "The Dark Knight Rises", "watched": false, "duration": "2h 44m" }
+
+      ]
+    },
+    {
+      "id": "MV-005",
+      "title": "Parasite",
+      "year": 2019,
+      "genre": "Thriller",
+      "rating": 8.5,
+      "director": "Bong Joon-ho",
+      "duration": "2h 12m",
+      "poster": "https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
+      "description": "A poor family schemes to become employed by a wealthy family by infiltrating their household.",
+      "language": "Korean",
+      "trending": false,
+      "parts": []
+    },
+    {
+      "id": "MV-006",
+      "title": "Spirited Away",
+      "year": 2001,
+      "genre": "Animation",
+      "rating": 8.6,
+      "director": "Hayao Miyazaki",
+      "duration": "2h 5m",
+      "poster": "https://image.tmdb.org/t/p/w500/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg",
+      "description": "A young girl wanders into a world ruled by gods, witches, and spirits where humans are changed into beasts.",
+      "language": "Japanese",
+      "trending": false,
+      "parts": []
+    },
+    {
+      "id": "MV-007",
+      "title": "The Godfather",
+      "year": 1972,
+      "genre": "Drama",
+      "rating": 9.2,
+      "director": "Francis Ford Coppola",
+      "duration": "8h 56m",
+      "poster": "https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+      "description": "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.",
+      "language": "English",
+
+      "trending": false,
+      "parts": [
+        { "partId": "p1", "title": "The Godfather", "watched": false, "duration": "2h 55m" },
+        { "partId": "p2", "title": "The Godfather Part II", "watched": false, "duration": "3h 22m" },
+        { "partId": "p3", "title": "The Godfather Part III", "watched": false, "duration": "2h 42m" }
+      ]
+    },
+    {
+      "id": "MV-008",
+      "title": "Get Out",
+      "year": 2017,
+      "genre": "Thriller",
+      "rating": 7.7,
+      "director": null,
+      "duration": "1h 44m",
+      "poster": "https://image.tmdb.org/t/p/w500/tFXcEccSQMf3lfhfXKSU9iRBpa3.jpg",
+      "description": "A young African-American visits his white girlfriend's parents for the weekend, where his suspicions become a nightmare.",
+      "language": "English",
+      "trending": false,
+      "parts": []
+    },
+    {
+      "id": "MV-009",
+      "title": "Forrest Gump",
+      "year": 1994,
+      "genre": "Drama",
+      "rating": 8.8,
+      "director": "Robert Zemeckis",
+      "duration": "2h 22m",
+      "poster": "https://image.tmdb.org/t/p/w500/arw2vcBveWOVZr6pxd9XTd1TdQa.jpg",
+      "description": "The story of a man with a low IQ who accomplished great things in his life.",
+      "language": "English",
+      "trending": false,
+      "parts": []
+    },
+    {
+      "id": "MV-010",
+      "title": "The Hangover",
+      "year": 2009,
+      "genre": "Comedy",
+      "rating": 7.7,
+      "director": "Todd Phillips",
+      "duration": "1h 40m",
+
+      "poster": "https://image.tmdb.org/t/p/w500/uluhlXubGu1VxU63X9VHCLWDAYP.jpg",
+      "description": "Three buddies wake up from a bachelor party in Las Vegas with no memory of the previous night.",
+      "language": "English",
+      "trending": false,
+      "parts": [
+        { "partId": "p1", "title": "The Hangover", "watched": false, "duration": "1h 40m" },
+        { "partId": "p2", "title": "The Hangover Part II", "watched": false, "duration": "1h 42m" },
+        { "partId": "p3", "title": "The Hangover Part III", "watched": false, "duration": "1h 40m" }
+      ]
+    },
+    {
+      "id": "MV-011",
+      "title": "Avengers: Endgame",
+      "year": 2019,
+      "genre": "Action",
+      "rating": 8.4,
+      "director": "Russo Brothers",
+      "duration": "3h 1m",
+      "poster": "https://image.tmdb.org/t/p/w500/or06FN3Dka5tukK1e9sl16pB3iy.jpg",
+      "description": "The Avengers assemble once more to undo Thanos's actions and restore order to the universe.",
+      "language": "English",
+      "trending": true,
+      "parts": []
+    },
+    {
+      "id": "MV-012",
+      "title": "Coco",
+      "year": 2017,
+      "genre": "Animation",
+      "rating": 8.4,
+      "director": "Lee Unkrich",
+      "duration": null,
+      "poster": "https://image.tmdb.org/t/p/w500/eKi8dIrr8voobbaGzDpe8w0PVbC.jpg",
+      "description": "A young boy is transported to the Land of the Dead where he seeks the help of his deceased musician great-great-grandfather.",
+      "language": "English",
+      "trending": false,
+      "parts": []
+    },
+    {
+      "id": "MV-013",
+      "title": "Mystery Movie 2024",
+
+      "year": 2024,
+      "genre": null,
+      "rating": null,
+      "director": null,
+      "duration": null,
+      "poster": null,
+      "description": null,
+      "language": null,
+      "trending": false,
+      "parts": []
+    },
+    {
+      "id": "MV-014",
+      "title": "The Lord of the Rings",
+      "year": 2001,
+      "genre": "Action",
+      "rating": 8.9,
+      "director": "Peter Jackson",
+      "duration": "9h 18m",
+      "poster": "https://image.tmdb.org/t/p/w500/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg",
+      "description": "An epic high fantasy adventure following the journey to destroy the One Ring and defeat the Dark Lord Sauron.",
+      "language": "English",
+      "trending": true,
+      "parts": [
+        { "partId": "p1", "title": "The Fellowship of the Ring", "watched": false, "duration": "2h 58m" },
+        { "partId": "p2", "title": "The Two Towers", "watched": false, "duration": "2h 59m" },
+        { "partId": "p3", "title": "The Return of the King", "watched": false, "duration": "3h 21m" }
+      ]
+    },
+    {
+      "id": "MV-015",
+      "title": "Whiplash",
+      "year": 2014,
+      "genre": "Drama",
+      "rating": 8.5,
+      "director": "Damien Chazelle",
+      "duration": "1h 46m",
+      "poster": "https://image.tmdb.org/t/p/w500/7fn624j5lj3xTme2SgiLCeuedmO.jpg",
+      "description": "A promising young drummer enrolls at a cut-throat music conservatory where his dreams of greatness are mentored by an instructor who will stop at nothing.",
+      "language": "English",
+      "trending": false,
+      "parts": []
+
+    }
+  ]
+}
